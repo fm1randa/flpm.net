@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "flpm-net",
+  "compatibility_date": "2026-12-08",
+  "observability": {
+    "enabled": true
+  },
+  "routes": [
+    { "pattern": "flpm.net", "custom_domain": true },
+    { "pattern": "www.flpm.net", "custom_domain": true }
+  ],
+  "assets": {
+    "not_found_handling": "single-page-application"
+  }
+}
